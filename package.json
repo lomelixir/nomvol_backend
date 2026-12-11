@@ -15,7 +15,8 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx watch index.js"
+    "dev": "tsx watch index.ts",
+    "db:init": "tsx src/config/init.ts"
   },
   "dependencies": {
     "cors": "^2.8.6",
